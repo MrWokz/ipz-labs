@@ -1,0 +1,63 @@
+[submodule "ipz-lab1"]
+	path = ipz-lab1
+	url = https://github.com/MrWokz/ipz-lab1.git
+[submodule "ipz-lab2"]
+	path = ipz-lab2
+	url = https://github.com/MrWokz/ipz-lab2.git
+[submodule "ipz-lab3"]
+	path = ipz-lab3
+	url = https://github.com/MrWokz/ipz-lab3.git
+[submodule "ipz-lab4"]
+	path = ipz-lab4
+	url = https://github.com/MrWokz/ipz-lab4.git
+[submodule "ipz-lab5"]
+	path = ipz-lab5
+	url = https://github.com/MrWokz/ipz-lab5.git
+[submodule "ipz-lab6"]
+	path = ipz-lab6
+	url = https://github.com/MrWokz/ipz-lab6.git
+[submodule "ipz-lab7"]
+	path = ipz-lab7
+	url = https://github.com/MrWokz/ipz-lab7.git
+[submodule "ipz-lab8"]
+	path = ipz-lab8
+	url = https://github.com/MrWokz/ipz-lab8.git
+[submodule "ipz-lab9"]
+	path = ipz-lab9
+	url = https://github.com/MrWokz/ipz-lab9.git
+[submodule "ipz-lab10"]
+	path = ipz-lab10
+	url = https://github.com/MrWokz/ipz-lab10.git
+[submodule "ipz-lab11"]
+	path = ipz-lab11
+	url = https://github.com/MrWokz/ipz-lab11.git
+[submodule "ipz-lab12"]
+	path = ipz-lab12
+	url = https://github.com/MrWokz/ipz-lab12.git
+[submodule "ipz-lab13"]
+	path = ipz-lab13
+	url = https://github.com/MrWokz/ipz-lab13.git
+[submodule "ipz-lab14"]
+	path = ipz-lab14
+	url = https://github.com/MrWokz/ipz-lab14.git
+[submodule "ipz-lab15"]
+	path = ipz-lab15
+	url = https://github.com/MrWokz/ipz-lab15.git
+[submodule "ipz-lab16"]
+	path = ipz-lab16
+	url = https://github.com/MrWokz/ipz-lab16.git
+[submodule "ipz-lab17"]
+	path = ipz-lab17
+	url = https://github.com/MrWokz/ipz-lab17.git
+[submodule "ipz-lab18"]
+	path = ipz-lab18
+	url = https://github.com/MrWokz/ipz-lab18.git
+[submodule "ipz-lab19"]
+	path = ipz-lab19
+	url = https://github.com/MrWokz/ipz-lab19.git
+[submodule "ipz-lab20"]
+	path = ipz-lab20
+	url = https://github.com/MrWokz/ipz-lab20.git
+[submodule "ipz-lab21"]
+	path = ipz-lab21
+	url = https://github.com/MrWokz/ipz-lab21.git
